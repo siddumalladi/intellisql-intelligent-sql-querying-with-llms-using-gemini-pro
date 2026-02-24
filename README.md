@@ -1,3 +1,6 @@
+live demo:https://intellisql-intelligent-sql-querying-with-llms-using-gemini-pro.streamlit.app/
+
+
 IntelliSQL: Intelligent SQL Querying with LLMs Using Gemini Pro
 Scenario 1: Intelligent Query Assistance
 
